@@ -1,0 +1,2 @@
+# Whopliberance-
+Bloqueoindividual 
